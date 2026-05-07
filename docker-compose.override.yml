@@ -1,0 +1,9 @@
+services:
+  db:
+    ports:
+      - "5435:5432"
+
+  app:
+    env_file: .env.local
+    volumes:
+      - ./:/app
